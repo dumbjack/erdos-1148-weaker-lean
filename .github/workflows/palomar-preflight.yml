@@ -1,0 +1,15 @@
+name: Palomar Preflight
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  preflight:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+    with:
+      mode: full
+      execution_profile: palomar-standard-v1
+      repository: dumbjack/erdos-1148-weaker-lean
+      commit: 04d7d604ad488fddfb248e84aab89b2379124030
+      comparator_config_path: comparator.json
